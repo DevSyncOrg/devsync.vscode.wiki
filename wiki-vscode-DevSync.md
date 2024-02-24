@@ -1,4 +1,4 @@
-Welcome to the devsync.vscode wiki!
+<h1> Welcome to the devsync.vscode wiki! </h1>
 
 <h2> Vscode Extension API </h2>
 
